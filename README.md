@@ -1,9 +1,10 @@
 # Containers-RedBlackTree
 
-A self-balancing Red-Black Tree implementation providing guaranteed O(log n) performance for all operations. Features automatic rebalancing, range queries, and full Collection protocol compliance.
-
-![Pharo Version](https://img.shields.io/badge/Pharo-10+-blue)
+[![CI](https://github.com/pharo-containers/Containers-RedBlackTree/actions/workflows/CI.yml/badge.svg)](https://github.com/pharo-containers/Containers-RedBlackTree/actions/workflows/CI.yml)
+![Pharo](https://img.shields.io/badge/Pharo-13%20%7C%2014%20%7C%2015-blue)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+
+A self-balancing Red-Black Tree implementation providing guaranteed O(log n) performance for all operations. Features automatic rebalancing, range queries, and full Collection protocol compliance.
 
 ## What is a Red-Black Tree?
 
@@ -14,7 +15,7 @@ To install `Container-RedBlackTree`, go to the Playground (Ctrl+OW) in your [Pha
 ```smalltalk
 Metacello new
   baseline: 'ContainersRedBlackTree';
-  repository: 'github://pharo-containers/Container-RedBlackTree/src';
+  repository: 'github://pharo-containers/Containers-RedBlackTree:v1.0.0/';
   load
 ```
 
@@ -23,7 +24,7 @@ Metacello new
 ```smalltalk
 spec 
    baseline: 'ContainersRedBlackTree' 
-   with: [ spec repository: 'github://pharo-containers/Container-RedBlackTree/src' ].
+   with: [ spec repository: 'github://pharo-containers/Containers-RedBlackTree:v1.0.0/' ].
 ```
 
 ## Why use Containers-RedBlackTree?
